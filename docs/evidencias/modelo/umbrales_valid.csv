@@ -1,0 +1,6 @@
+objetivo,puntaje,umbral,precision_valid,recall_valid,f1_valid,alertas_por_dia_valid
+y_demora15,ref_y_demora15,0.185,0.2524,0.7024,0.3713,392.7
+y_demora15,base_y_demora15,0.45,0.3007,0.5762,0.3952,270.4
+y_demora15,final_y_demora15,0.515,0.3193,0.6159,0.4206,272.2
+y_demora60,ref_y_demora60,0.045,0.0495,0.2846,0.0843,119.3
+y_demora60,final_y_demora60,0.53,0.1169,0.239,0.157,42.4

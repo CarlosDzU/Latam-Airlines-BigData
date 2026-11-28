@@ -1,0 +1,2 @@
+dia,run,modo,vuelos,alertas_ambar_o_roja,precision_ambar,recall_ambar,alertas_rojas,precision_roja,recall_roja,coincidencia_con_lote,diferencia_max_probabilidad,anticipacion_minima_min,anticipacion_media_min,lotes
+2025-01-30,20261128T231457,continuo,840,352,0.3466,0.7219,77,0.0909,0.3182,1.0,0.0,120.0,148.1,34

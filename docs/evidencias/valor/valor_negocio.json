@@ -1,0 +1,266 @@
+{
+  "ejecucion_utc": "2026-11-28T23:08:26+00:00",
+  "vuelos_evaluados": 259325,
+  "dias": 365,
+  "tasa_demora15_evaluada": 0.1846,
+  "linea_base": {
+    "anio": 2025,
+    "vuelos_programados": 303468,
+    "vuelos_operados": 298582,
+    "tasa_salida_15": 0.1896,
+    "tasa_salida_60": 0.0254,
+    "tasa_llegada_15": 0.1783,
+    "puntualidad_llegada_vra": 0.8217,
+    "demora_media_min": 6.1,
+    "tasa_cancelacion": 0.016,
+    "otp_llegada_cirium_pct": 82.4,
+    "fuente_otp": "Cirium (2026, 2 de enero), The On-Time Performance Review 2025, pág. 5: LATAM Airlines puesto 7 global, 82,40 % de llegadas a tiempo (dentro de 15 min) en 580 707 vuelos.",
+    "costo_demoras_bajo_usd": 192205151,
+    "costo_demoras_base_usd": 502069914,
+    "costo_demoras_alto_usd": 971520310,
+    "vuelos_nacionales_operados": 259327,
+    "pasajeros_por_vuelo": 149.9,
+    "pasajeros_con_conexion_por_vuelo": 25.2
+  },
+  "umbral": 0.515,
+  "costo_pasajero_usd": 684.549241766255,
+  "tasa_conexion": 0.20170578606118014,
+  "pasajeros_con_conexion_por_vuelo": 25.15604219526478,
+  "principal": [
+    {
+      "ambito": "red",
+      "regla": "umbral",
+      "politica": "azar",
+      "escenario": "bajo",
+      "alertas": 74802.0,
+      "aciertos": 17134.47508621926,
+      "precision": 0.2290643978265188,
+      "recall": 0.35788531207509366,
+      "costo_detectado_usd": 48546470.24221976,
+      "costo_actuar_usd": 14630792.811530812,
+      "pasajeros_por_acierto": 1.2473615768766189,
+      "pct_de_los_que_conectan": 0.049584969177361875
+    },
+    {
+      "ambito": "red",
+      "regla": "umbral",
+      "politica": "azar",
+      "escenario": "base",
+      "alertas": 74802.0,
+      "aciertos": 17134.47508621926,
+      "precision": 0.2290643978265188,
+      "recall": 0.35788531207509366,
+      "costo_detectado_usd": 127597757.02762274,
+      "costo_actuar_usd": 37080039.469300285,
+      "pasajeros_por_acierto": 3.1612925628077653,
+      "pct_de_los_que_conectan": 0.12566732629359428
+    },
+    {
+      "ambito": "red",
+      "regla": "umbral",
+      "politica": "azar",
+      "escenario": "alto",
+      "alertas": 74802.0,
+      "aciertos": 17134.47508621926,
+      "precision": 0.2290643978265188,
+      "recall": 0.35788531207509366,
+      "costo_detectado_usd": 249397534.21251398,
+      "costo_actuar_usd": 60979286.97671588,
+      "pasajeros_por_acierto": 5.19884469282767,
+      "pct_de_los_que_conectan": 0.20666385643947874
+    },
+    {
+      "ambito": "red",
+      "regla": "umbral",
+      "politica": "tabla",
+      "escenario": "bajo",
+      "alertas": 74802.0,
+      "aciertos": 21095.0,
+      "precision": 0.28201117617176014,
+      "recall": 0.44060822524385407,
+      "costo_detectado_usd": 61402488.64285021,
+      "costo_actuar_usd": 13350342.279381521,
+      "pasajeros_por_acierto": 0.9245026852533794,
+      "pct_de_los_que_conectan": 0.036750720883565784
+    },
+    {
+      "ambito": "red",
+      "regla": "umbral",
+      "politica": "tabla",
+      "escenario": "base",
+      "alertas": 74802.0,
+      "aciertos": 21095.0,
+      "precision": 0.28201117617176014,
+      "recall": 0.44060822524385407,
+      "costo_detectado_usd": 161751104.72276762,
+      "costo_actuar_usd": 33797389.59629585,
+      "pasajeros_por_acierto": 2.3404476666180023,
+      "pct_de_los_que_conectan": 0.09303719752300915
+    },
+    {
+      "ambito": "red",
+      "regla": "umbral",
+      "politica": "tabla",
+      "escenario": "alto",
+      "alertas": 74802.0,
+      "aciertos": 21095.0,
+      "precision": 0.28201117617176014,
+      "recall": 0.44060822524385407,
+      "costo_detectado_usd": 316785824.95749223,
+      "costo_actuar_usd": 55589120.203864805,
+      "pasajeros_por_acierto": 3.8495111079449225,
+      "pct_de_los_que_conectan": 0.1530253081174085
+    },
+    {
+      "ambito": "red",
+      "regla": "umbral",
+      "politica": "modelo",
+      "escenario": "bajo",
+      "alertas": 74802.0,
+      "aciertos": 25366.0,
+      "precision": 0.3391085799844924,
+      "recall": 0.529815986799507,
+      "costo_detectado_usd": 75811301.57329923,
+      "costo_actuar_usd": 11938048.601250054,
+      "pasajeros_por_acierto": 0.6875062660506372,
+      "pct_de_los_que_conectan": 0.027329667390208513
+    },
+    {
+      "ambito": "red",
+      "regla": "umbral",
+      "politica": "modelo",
+      "escenario": "base",
+      "alertas": 74802.0,
+      "aciertos": 25366.0,
+      "precision": 0.3391085799844924,
+      "recall": 0.529815986799507,
+      "costo_detectado_usd": 199550569.15031323,
+      "costo_actuar_usd": 30155823.6821414,
+      "pasajeros_por_acierto": 1.7366588486848256,
+      "pct_de_los_que_conectan": 0.06903545618204296
+    },
+    {
+      "ambito": "red",
+      "regla": "umbral",
+      "politica": "modelo",
+      "escenario": "alto",
+      "alertas": 74802.0,
+      "aciertos": 25366.0,
+      "precision": 0.3391085799844924,
+      "recall": 0.529815986799507,
+      "costo_detectado_usd": 390754193.0529196,
+      "costo_actuar_usd": 49614158.171882555,
+      "pasajeros_por_acierto": 2.857254629071033,
+      "pct_de_los_que_conectan": 0.11358124648116805
+    }
+  ],
+  "intervalos": [
+    {
+      "ambito": "red",
+      "medida": "aciertos_modelo_menos_tabla",
+      "valor": 4271.0,
+      "ic_bajo": 3023.7000000000003,
+      "ic_alto": 5451.274999999999
+    },
+    {
+      "ambito": "red",
+      "medida": "pasajeros_por_acierto",
+      "valor": 1.7366588486848256,
+      "ic_bajo": 1.6122980419049027,
+      "ic_alto": 1.8893966965468494
+    },
+    {
+      "ambito": "SBGR",
+      "medida": "aciertos_modelo_menos_tabla",
+      "valor": 927.0,
+      "ic_bajo": 564.8250000000002,
+      "ic_alto": 1298.025
+    },
+    {
+      "ambito": "SBGR",
+      "medida": "pasajeros_por_acierto",
+      "valor": 1.4650912115814276,
+      "ic_bajo": 1.3708206201606177,
+      "ic_alto": 1.582210632061288
+    },
+    {
+      "ambito": "SBSP",
+      "medida": "aciertos_modelo_menos_tabla",
+      "valor": 1162.0,
+      "ic_bajo": 864.8750000000001,
+      "ic_alto": 1456.0749999999998
+    },
+    {
+      "ambito": "SBSP",
+      "medida": "pasajeros_por_acierto",
+      "valor": 1.620675896399043,
+      "ic_bajo": 1.4351665968655494,
+      "ic_alto": 1.8367303374502286
+    },
+    {
+      "ambito": "resto",
+      "medida": "aciertos_modelo_menos_tabla",
+      "valor": 2182.0,
+      "ic_bajo": 1528.8250000000003,
+      "ic_alto": 2856.05
+    },
+    {
+      "ambito": "resto",
+      "medida": "pasajeros_por_acierto",
+      "valor": 2.289868416387357,
+      "ic_bajo": 2.0702106088517964,
+      "ic_alto": 2.5693424726092857
+    }
+  ],
+  "trazabilidad": [
+    {
+      "objetivo": "Proteger las conexiones de los vuelos con riesgo de salir tarde",
+      "hallazgo": "Con las mismas alertas, el modelo acierta 33.9 % y la tabla de tasas 28.2 % (test 2025); detecta 53.0 % de las demoras",
+      "decision": "A T-2 h, revisar los vuelos en alerta, reubicar a los pasajeros que perderían su conexión y, si conviene, mover la salida 15 min",
+      "responsable": "Jefe de turno del CCO de LATAM Brasil (rol propuesto)",
+      "efecto": "Conviene si en cada acierto se protegen 1.7 pasajeros, 6.9 % de los que conectan. Frente a la tabla: 4,271 aciertos más en 2025 (IC 95 % 3,024 a 5,451). Línea base: 19.0 % de salidas con 15 min o más"
+    },
+    {
+      "objetivo": "Usar la alerta en SBGR",
+      "hallazgo": "El modelo acierta 36.6 % y la tabla 34.1 % con las mismas alertas; diferencia de 927 aciertos (IC 95 % 565 a 1,298)",
+      "decision": "Usar la lista del modelo",
+      "responsable": "Coordinador de hub en SBGR (rol propuesto)",
+      "efecto": "Conviene desde 1.5 pasajeros protegidos por acierto"
+    },
+    {
+      "objetivo": "Usar la alerta en SBSP",
+      "hallazgo": "El modelo acierta 35.8 % y la tabla 26.9 % con las mismas alertas; diferencia de 1,162 aciertos (IC 95 % 865 a 1,456)",
+      "decision": "Usar la lista del modelo",
+      "responsable": "Coordinador de hub en SBSP (rol propuesto)",
+      "efecto": "Conviene desde 1.6 pasajeros protegidos por acierto"
+    },
+    {
+      "objetivo": "Ajustar la programación donde la demora se acumula",
+      "hallazgo": "La franja 18-23 h tiene 25.6 % de salidas con 15 min o más (red: 18.5 %)",
+      "decision": "Estudiar más holgura de giro en las rotaciones de la franja 18-23 h, con su costo en utilización",
+      "responsable": "Planeamiento de red y programación (rol propuesto)",
+      "efecto": "Cota superior, no estimación: 4357 salidas menos con 15 min o más si la franja llegara al promedio; el efecto real depende de cuánta holgura se agregue"
+    },
+    {
+      "objetivo": "Anticipar el efecto del clima reportado en el METAR",
+      "hallazgo": "Con niebla en el origen a T-2 h la tasa es 29.2 % frente a 17.7 % con tiempo VFR (1475 vuelos en 2025)",
+      "decision": "Protocolo de clima: si el METAR de T-2 h reporta niebla, esos vuelos entran a la lista de revisión (es lo que hace la capa de velocidad del notebook 17)",
+      "responsable": "Despacho de vuelos y meteorología del CCO (rol propuesto)",
+      "efecto": "Cota superior: 1475 salidas con riesgo 1.7 veces mayor; ya están dentro del puntaje del modelo, no es un ahorro adicional"
+    },
+    {
+      "objetivo": "Cortar la propagación de demoras en la red",
+      "hallazgo": "Cuando 30-50 % de las salidas previas del origen ya iban atrasadas, la tasa sube a 37.0 % (red: 18.5 %)",
+      "decision": "Escalar al coordinador del hub cuando en las 2 h previas a T-2 h el aeropuerto esté en la condición '30-50 %' (K3 del tablero), que es la de mayor tasa medida",
+      "responsable": "Coordinador de hub del CCO (rol propuesto)",
+      "efecto": "Cota superior: 15397 salidas de 2025 en esa condición; el aporte es avisarlo de forma sistemática"
+    },
+    {
+      "objetivo": "Mantener la calidad de la alerta en el tiempo",
+      "hallazgo": "Las métricas cambian por temporada y la red cambia (deriva medida con PSI en el notebook 16)",
+      "decision": "Revisar cada mes el K4 y reentrenar según la regla del notebook 16",
+      "responsable": "Analítica de operaciones (rol propuesto)",
+      "efecto": "Sostener el efecto sobre la línea base de 19.0 % de salidas con 15 min o más"
+    }
+  ]
+}

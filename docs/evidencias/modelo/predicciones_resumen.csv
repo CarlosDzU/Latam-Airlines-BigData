@@ -1,0 +1,7 @@
+particion,nivel_alerta,vuelos,dias,por_dia
+test,ambar,84379,365,231.2
+test,rojo,13420,365,36.8
+test,verde,200783,365,550.1
+valid,ambar,42438,184,230.6
+valid,rojo,7800,184,42.4
+valid,verde,89057,184,484.0

@@ -1,0 +1,5 @@
+objetivo,tipo,params,segundos_entrenamiento,valid_total_auc_roc,valid_total_auc_pr,valid_latam_br_auc_roc,valid_latam_br_auc_pr
+y_demora15,random_forest,"{""numTrees"": 40, ""maxDepth"": 10}",129,0.7075,0.4093,0.7174,0.3908
+y_demora15,gbt,"{""maxIter"": 40, ""maxDepth"": 5, ""stepSize"": 0.1}",118,0.7098,0.415,0.7167,0.3837
+y_demora60,random_forest,"{""numTrees"": 40, ""maxDepth"": 10}",112,0.7282,0.1757,0.7051,0.0859
+y_demora60,gbt,"{""maxIter"": 40, ""maxDepth"": 5, ""stepSize"": 0.1}",115,0.734,0.1922,0.6928,0.0798

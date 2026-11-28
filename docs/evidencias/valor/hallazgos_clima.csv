@@ -1,0 +1,7 @@
+grupo,vuelos,tasa_demora15
+niebla,1475,0.2922
+tormenta,5912,0.2877
+lluvia,7248,0.2715
+IFR/LIFR sin niebla,18868,0.2116
+VFR/MVFR sin fenómenos,222704,0.1768
+sin METAR,3118,0.1309
