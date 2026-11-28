@@ -42,7 +42,7 @@ ORDER BY c.severidad;
 SELECT numero_vuelo, origen, destino, salida_prog_utc, nivel_alerta, prob_demora15, prob_demora60,
        o_categoria_vuelo, minutos_antes_de_salida
 FROM alertas_tiempo_real
-WHERE run = (SELECT MAX(run) FROM alertas_tiempo_real WHERE run NOT LIKE '%replay')
+WHERE run = (SELECT MAX(run) FROM alertas_tiempo_real WHERE run NOT LIKE '%replay' AND run NOT LIKE '%contraste')
   AND nivel_alerta IN ('ambar', 'rojo')
 ORDER BY salida_prog_utc;
 

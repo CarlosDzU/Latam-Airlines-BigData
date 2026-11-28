@@ -64,11 +64,11 @@ Los datos completos no se versionan: los notebooks de ingesta los descargan de l
 | `09_Analisis-Exploratorio` | Preguntas de negocio respondidas con gráficos |
 | `10_Modelo-Base` | Modelo base frente a una referencia trivial |
 | `11_Rendimiento-Escalabilidad` | Optimizaciones medidas y prueba de escalabilidad |
-| `12_Modelo-Final` | Random Forest y GBT para la alerta ámbar (15 min) y roja (60 min); modelo y umbral elegidos por el beneficio en US$ de reprogramar con anticipación, comparado con las referencias |
+| `12_Modelo-Final` | Random Forest y GBT para la alerta ámbar (15 min) y roja (60 min), comparados con las referencias |
 | `13_Predicciones-Lote` | Aplica los modelos guardados y publica el nivel de alerta de cada vuelo (capa por lotes) |
 | `14_Modelo-Estrella-KPI` | Tabla de hechos, dimensiones e indicadores K1–K4 para el tablero; actualiza el catálogo de Glue |
-| `15_Valor-Negocio` | ¿Conviene reprogramar con anticipación? Línea base y costo de las demoras de 2025, costo evitable frente a la tabla de tasas con las mismas alertas, punto de equilibrio y trazabilidad (costos de University of Westminster, 2015, para EUROCONTROL) |
-| `16_Monitoreo-Deriva` | Deriva de las variables (PSI) y valor mensual de la alerta frente a la tabla de tasas: cuándo reentrenar |
+| `15_Valor-Negocio` | ¿Conviene reprogramar con anticipación? Línea base, costo de las conexiones perdidas, cuántos pasajeros hay que proteger por alerta y trazabilidad |
+| `16_Monitoreo-Deriva` | Deriva de las variables (PSI) y aciertos mensuales frente a la tabla de tasas: cuándo reentrenar |
 | `17_Alertas-Tiempo-Real` | Capa de velocidad con Spark Structured Streaming: alertas a medida que llega el METAR |
 
 ---
@@ -210,7 +210,7 @@ Los notebooks de la Unidad 2 dependen unos de otros:
 | 3 | `14_Modelo-Estrella-KPI`, `15_Valor-Negocio` y `16_Monitoreo-Deriva` | Las predicciones del 13; entre ellos no dependen |
 | 4 | `17_Alertas-Tiempo-Real` | Los modelos y umbrales del 12. El parámetro `MODO` elige `"continuo"` (Spark revisa cada pocos segundos si llegó un METAR) o `"una_vez"` (procesa lo que haya y termina) |
 
-Los costos que usan el 12, el 15 y el 16 están en `config/pipeline.yaml` (`valor_negocio`), cada uno con su fuente: University of Westminster (2015) para EUROCONTROL, la flota del Form 20-F 2025 de LATAM, y Eurostat y el Banco Central Europeo para pasar de euros de 2014 a dólares.
+Los costos del notebook 15 están en `config/pipeline.yaml` (`valor_negocio`), cada uno con su fuente.
 
 Para guardar en GitHub un notebook ejecutado desde el clúster (el nodo es nuevo en cada sesión, así que hay que configurar la identidad de git y autenticarse de nuevo):
 
