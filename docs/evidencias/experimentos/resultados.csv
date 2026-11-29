@@ -1,0 +1,26 @@
+paso,prueba,objetivo,algoritmo,parametros,variables,auc_pr_valid,auc_roc_valid,segundos
+2 ablación,A: modelo actual,y_demora15,random_forest,"(40, 10)",37,0.39,0.7174,135
+2 ablación,A + B,y_demora15,random_forest,"(40, 10)",42,0.3922,0.7177,133
+2 ablación,A + C,y_demora15,random_forest,"(40, 10)",50,0.4248,0.7437,134
+2 ablación,A + D,y_demora15,random_forest,"(40, 10)",47,0.4114,0.7286,131
+2 ablación,A + E,y_demora15,random_forest,"(40, 10)",50,0.421,0.7419,139
+2 ablación,F: todas,y_demora15,random_forest,"(40, 10)",78,0.464,0.7644,145
+2 ablación,F sin B,y_demora15,random_forest,"(40, 10)",73,0.4633,0.7636,147
+2 ablación,F sin C,y_demora15,random_forest,"(40, 10)",65,0.443,0.7493,150
+2 ablación,F sin D,y_demora15,random_forest,"(40, 10)",68,0.46,0.7621,144
+2 ablación,F sin E,y_demora15,random_forest,"(40, 10)",65,0.4344,0.7467,138
+3 entrenamiento,Solo Brasil,y_demora15,random_forest,"(40, 10)",78,0.4651,0.7656,94
+3 entrenamiento,Solo LATAM Brasil,y_demora15,random_forest,"(40, 10)",78,0.4618,0.7667,43
+4 grilla,"logistica (50, 0.01)",y_demora15,logistica,"(50, 0.01)",78,0.4593,0.7627,26
+4 grilla,"random_forest (40, 10)",y_demora15,random_forest,"(40, 10)",78,0.4659,0.7658,88
+4 grilla,"random_forest (40, 8)",y_demora15,random_forest,"(40, 8)",78,0.4573,0.7611,55
+4 grilla,"random_forest (40, 12)",y_demora15,random_forest,"(40, 12)",78,0.4701,0.7687,168
+4 grilla,"random_forest (80, 12)",y_demora15,random_forest,"(80, 12)",78,0.471,0.7696,361
+4 grilla,"random_forest (40, 14)",y_demora15,random_forest,"(40, 14)",78,0.467,0.7695,307
+4 grilla,"gbt (40, 5)",y_demora15,gbt,"(40, 5)",78,0.4672,0.7658,96
+4 grilla,"gbt (80, 5)",y_demora15,gbt,"(80, 5)",78,0.4761,0.7705,166
+4 grilla,"gbt (80, 7)",y_demora15,gbt,"(80, 7)",78,0.476,0.772,280
+4 grilla,promedio RF + GBT,y_demora15,promedio,"random_forest (80, 12) + gbt (80, 5)",78,0.4793,0.773,0
+4b roja,roja A: modelo actual,y_demora60,random_forest,"(40, 10)",37,0.0896,0.7058,124
+4b roja,"roja random_forest (80, 12)",y_demora60,random_forest,"(80, 12)",78,0.1641,0.7702,295
+4b roja,"roja gbt (80, 5)",y_demora60,gbt,"(80, 5)",78,0.158,0.7743,178
