@@ -1,0 +1,7 @@
+objetivo,modelo,auc_pr,auc_roc,precision,recall,f1,alertas,aciertos,pct_alertado,umbral
+y_demora15,modelo actual,0.3738,0.7059,0.326,0.5611,0.4124,97455,31767,0.3264,0.515
+y_demora15,finalista,0.4697,0.7705,0.3952,0.6031,0.4775,86405,34145,0.2894,0.545
+y_demora15,"finalista, mismas alertas",0.4697,0.7705,0.3759,0.6471,0.4756,97456,36634,0.3264,0.5192
+y_demora60,modelo actual,0.065,0.6847,0.0978,0.173,0.1249,13420,1312,0.0449,0.53
+y_demora60,finalista,0.1697,0.7657,0.2193,0.2639,0.2395,9130,2002,0.0306,0.635
+y_demora60,"finalista, mismas alertas",0.1697,0.7657,0.1787,0.3162,0.2284,13421,2399,0.0449,0.5928

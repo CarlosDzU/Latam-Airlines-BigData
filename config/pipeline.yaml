@@ -30,6 +30,7 @@ lake:
     stream_metar: stream/metar_llegadas         # carpeta donde "llegan" los METAR que lee el flujo
     checkpoints: checkpoints                    # progreso y estado de las consultas de streaming
     scale_test: scale-test/vuelos_replica   # réplicas de la prueba de escalabilidad; nunca se usan en el análisis
+    experimentos: experimentos/features   # tabla de trabajo del notebook 18
     evidencias: evidencias
 
 # Catálogo de Glue y Athena (los crea infra/almacenamiento con el prefijo del proyecto)
@@ -177,6 +178,16 @@ modelo_final:
   hubs: [SBGR, SBSP]
   # Cierre del gobierno de EE. UU. (afectó el control de tránsito aéreo): se reporta con y sin ese periodo
   cierre_gobierno_eeuu: ["2025-10-01", "2025-11-15"]
+
+# Experimentos para mejorar el modelo (notebook 18). Las grillas y la regla se fijan antes de ver resultados.
+experimentos:
+  # El modelo actual se reemplaza solo si el AUC-PR de LATAM Brasil en valid sube al menos esto (decisión del proyecto)
+  margen_auc_pr: 0.02
+  ventana_horas: 3          # salidas recientes que describen el estado de la red
+  espera_maxima_min: 300    # tope de la demora que aporta cada vuelo al estado de la red
+  grilla_rf: [[40, 8], [40, 12], [80, 12], [40, 14]]        # [árboles, profundidad]
+  grilla_gbt: [[40, 5], [80, 5], [80, 7]]                   # [iteraciones, profundidad], paso 0.1
+  remuestreos: 1000         # bootstrap por días de 2025
 
 # Valor de negocio (notebook 15). Toda cifra lleva su fuente; el registro completo (cita, página, copia del
 # documento) está fuera del repo, en las fuentes del informe.

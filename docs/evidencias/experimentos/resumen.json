@@ -1,0 +1,9 @@
+{
+  "ejecucion_utc": "2026-11-29T02:36:08+00:00",
+  "variables": "F: todas",
+  "entrenamiento": "Solo Brasil",
+  "finalista_ambar": "promedio RF + GBT",
+  "finalista_roja": "random_forest (80, 12)",
+  "mejora_auc_pr_valid": 0.0893,
+  "regla_cumplida": true
+}
