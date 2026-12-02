@@ -189,6 +189,11 @@ experimentos:
   grilla_gbt: [[40, 5], [80, 5], [80, 7]]                   # [iteraciones, profundidad], paso 0.1
   remuestreos: 1000         # bootstrap por días de 2025
 
+# Demo de punta a punta (notebook 19): mes posterior al periodo que se procesa si la página no envía otro.
+# La ANAC publica cada mes con unas semanas de retraso; 2026-10 es el último disponible al 1-dic-2026.
+demo:
+  mes: "2026-10"
+
 # Valor de negocio (notebook 15). Toda cifra lleva su fuente; el registro completo (cita, página, copia del
 # documento) está fuera del repo, en las fuentes del informe.
 valor_negocio:
