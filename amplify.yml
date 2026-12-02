@@ -1,0 +1,12 @@
+version: 1
+frontend:
+  phases:
+    build:
+      commands:
+        - python3 scripts/build_app_data.py
+  artifacts:
+    baseDirectory: app
+    files:
+      - '**/*'
+  cache:
+    paths: []

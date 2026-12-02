@@ -1,0 +1,3 @@
+owner         = "equipo-latam"
+lake_bucket   = "latam-bigdata-lake-xxxxxxxx"
+allowed_origin = "*"

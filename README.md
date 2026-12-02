@@ -48,6 +48,8 @@ Los datos completos no se versionan: los notebooks de ingesta los descargan de l
 | `data/muestra/` | Reservada para una muestra pequeña de los datos reales (aún vacía) |
 | `docs/` | Evidencias que generan los notebooks, en `docs/evidencias/` (Unidad 2: `modelo/`, `tablero/`, `valor/`, `monitoreo/` y `tiempo_real/`) |
 | `tablero/` | Consultas de Athena con las que el tablero lee los indicadores de gold |
+| `app/` | Aplicación web responsive: operación, tablero, alertas, riesgo, modelos, valor y plataforma |
+| `infra/aplicacion/` | API Lambda de solo lectura para Athena y METAR actual |
 
 ## Notebooks
 
@@ -74,6 +76,46 @@ Los datos completos no se versionan: los notebooks de ingesta los descargan de l
 ---
 
 ## Puesta en marcha
+
+### Aplicación web
+
+La aplicación funciona en dos niveles:
+
+1. **Modo histórico reproducible:** siempre disponible. `scripts/build_app_data.py`
+   genera `app/data/snapshot.json` directamente desde `docs/evidencias/`.
+2. **Modo AWS conectado:** la API serverless comprueba Glue/S3, ejecuta consultas
+   fijas en Athena y obtiene el METAR vigente de SBGR y SBSP. El navegador nunca
+   recibe credenciales ni puede enviar SQL arbitrario.
+
+Para probar la interfaz localmente:
+
+```sh
+python3 scripts/build_app_data.py
+python3 -m http.server 4173 --directory app
+# abrir http://localhost:4173
+```
+
+Para crear la API después de configurar un perfil AWS con credenciales rotadas:
+
+```sh
+cp infra/aplicacion/terraform.tfvars.example infra/aplicacion/terraform.tfvars
+# completar owner, lake_bucket y allowed_origin
+terraform -chdir=infra/aplicacion init
+terraform -chdir=infra/aplicacion plan
+terraform -chdir=infra/aplicacion apply
+terraform -chdir=infra/aplicacion output -raw api_url
+```
+
+En AWS Amplify, conectar la rama de la aplicación y crear la variable de entorno
+`APP_API_BASE` con ese output. Amplify usa `amplify.yml`, regenera el snapshot y
+publica el contenido de `app/`.
+
+> **Alcance de “en vivo”:** METAR y estado de AWS se consultan en el momento.
+> ANAC VRA es una fuente mensual, no un feed de vuelos actuales. Las alertas de
+> vuelos presentes solo deben habilitarse al contratar o recibir un feed
+> operacional de LATAM/proveedor aeronáutico con itinerario y estado de salida.
+> Hasta entonces, la aplicación identifica las predicciones como históricas y
+> no inventa vuelos actuales.
 
 ### 1. Requisitos en tu equipo
 
